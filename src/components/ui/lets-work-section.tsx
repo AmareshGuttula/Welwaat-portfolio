@@ -20,7 +20,7 @@ export function LetsWorkTogether() {
     }
 
     const handleBookCall = () => {
-        window.open("https://cal.com/welwaat/30min", "_blank")
+        document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })
     }
 
     return (

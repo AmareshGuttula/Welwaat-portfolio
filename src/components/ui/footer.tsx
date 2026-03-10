@@ -22,10 +22,10 @@ export function Footer({ className, ...props }: Omit<FooterProps, 'children'>) {
                         <LinksGroup
                             title="About Us"
                             links={[
-                                { title: 'Pricing', href: '#' },
-                                { title: 'Testimonials', href: '#' },
+                                { title: 'Pricing', href: '/#services' },
+                                { title: 'Testimonials', href: '/#testimonials' },
                                 { title: 'FAQs', href: '#' },
-                                { title: 'Contact Us', href: '#' },
+                                { title: 'Contact Us', href: '/#contact' },
                                 { title: 'Blog', href: '#' },
                             ]}
                         />

@@ -21,7 +21,7 @@ export function AboutSection() {
     ];
 
     return (
-        <section id="about" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
+        <section id="about" className="py-24 bg-background relative overflow-hidden">
 
             <div className="max-w-6xl mx-auto px-6 relative z-10">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -31,15 +31,15 @@ export function AboutSection() {
                         className="flex flex-col gap-6"
                         {...fadeIn}
                     >
-                        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 w-fit">
+                        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-foreground/5 border border-foreground/10 w-fit">
                             <span className="text-xs font-medium text-primary uppercase tracking-wider">Our Story</span>
                         </div>
 
-                        <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-white">
+                        <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground">
                             We build websites that convert visitors into <span className="text-primary italic">customers.</span>
                         </h2>
 
-                        <p className="text-lg text-white/60 leading-relaxed">
+                        <p className="text-lg text-muted-foreground leading-relaxed">
                             Founded on the principles of excellence and innovation, we are a team of developers,
                             designers, and problem solvers. We don't just build websites; we create experiences
                             that drive conversions and help businesses grow.
@@ -49,7 +49,7 @@ export function AboutSection() {
                             {features.map((feature, index) => (
                                 <div key={index} className="flex items-center gap-3">
                                     <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
-                                    <span className="text-white/80 text-sm">{feature}</span>
+                                    <span className="text-foreground/80 text-sm">{feature}</span>
                                 </div>
                             ))}
                         </div>
@@ -62,9 +62,9 @@ export function AboutSection() {
                                 Work with us
                                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                             </button>
-                            <button className="px-6 py-3 rounded-xl bg-white/5 border border-white/10 text-white font-semibold hover:bg-white/10 transition-all">
+                            <a href="#services" className="px-6 py-3 rounded-xl bg-foreground/5 border border-foreground/10 text-foreground font-semibold hover:bg-foreground/10 transition-all">
                                 Learn more
-                            </button>
+                            </a>
                         </div>
                     </motion.div>
 
@@ -76,28 +76,28 @@ export function AboutSection() {
                         viewport={{ once: true }}
                         transition={{ duration: 0.8 }}
                     >
-                        <div className="aspect-square relative rounded-3xl overflow-hidden border border-white/10 bg-gradient-to-br from-white/5 to-transparent p-8">
+                        <div className="aspect-square relative rounded-3xl overflow-hidden border border-foreground/10 bg-gradient-to-br from-foreground/5 to-transparent p-8">
                             {/* Abstract decorative elements */}
                             <div className="absolute inset-0 flex items-center justify-center">
-                                <div className="w-64 h-64 border-2 border-white/5 rounded-full animate-[spin_20s_linear_infinite]" />
+                                <div className="w-64 h-64 border-2 border-foreground/5 rounded-full animate-[spin_20s_linear_infinite]" />
                                 <div className="absolute w-48 h-48 border-2 border-primary/20 rounded-full animate-[spin_15s_linear_infinite_reverse]" />
                                 <div className="absolute w-32 h-32 bg-primary/10 rounded-full blur-xl animate-pulse" />
                             </div>
 
                             {/* Stats/Metrics overlay */}
-                            <div className="absolute top-8 left-8 p-4 rounded-2xl bg-black/40 backdrop-blur-md border border-white/10 shadow-2xl">
-                                <p className="text-2xl font-bold text-white">96%</p>
-                                <p className="text-xs text-white/40 uppercase tracking-tighter">Client Satisfaction</p>
+                            <div className="absolute top-8 left-8 p-4 rounded-2xl bg-background/60 backdrop-blur-md border border-foreground/10 shadow-2xl">
+                                <p className="text-2xl font-bold text-foreground">96%</p>
+                                <p className="text-xs text-muted-foreground uppercase tracking-tighter">Client Satisfaction</p>
                             </div>
 
-                            <div className="absolute bottom-12 right-8 p-4 rounded-2xl bg-black/40 backdrop-blur-md border border-white/10 shadow-2xl">
-                                <p className="text-2xl font-bold text-white">15+</p>
-                                <p className="text-xs text-white/40 uppercase tracking-tighter">Projects Delivered</p>
+                            <div className="absolute bottom-12 right-8 p-4 rounded-2xl bg-background/60 backdrop-blur-md border border-foreground/10 shadow-2xl">
+                                <p className="text-2xl font-bold text-foreground">15+</p>
+                                <p className="text-xs text-muted-foreground uppercase tracking-tighter">Projects Delivered</p>
                             </div>
 
                             {/* Floating image */}
                             <motion.div
-                                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 rounded-full border border-white/20 overflow-hidden shadow-2xl flex items-center justify-center cursor-pointer transition-[filter] duration-500 grayscale hover:grayscale-0 z-10"
+                                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 rounded-full border border-foreground/20 overflow-hidden shadow-2xl flex items-center justify-center cursor-pointer transition-[filter] duration-500 grayscale hover:grayscale-0 z-10"
                                 animate={{
                                     y: [0, -10, 0],
                                     rotate: [0, 5, 0]
